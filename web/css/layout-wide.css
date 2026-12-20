@@ -1,0 +1,35 @@
+@media (min-width: 720px) {
+  .app-header {
+    padding-inline: 24px;
+  }
+
+  .app-nav {
+    position: static;
+    display: flex;
+    gap: 4px;
+    padding: 0;
+    margin-left: 24px;
+    box-shadow: none;
+  }
+
+  .app-nav a {
+    min-height: var(--tap);
+    padding: 0 14px;
+  }
+
+  .app-nav a[aria-current='page'] {
+    background-position: center bottom 4px;
+  }
+
+  body.signed-in main {
+    padding-bottom: 48px;
+  }
+
+  .board-band {
+    padding: 20px 24px 36px;
+  }
+
+  .page {
+    padding: 32px 24px;
+  }
+}

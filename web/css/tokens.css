@@ -1,0 +1,28 @@
+:root {
+  --board: #23392e;
+  --paper: #f3f1ea;
+  --surface: #ffffff;
+  --ink: #1d2621;
+  --muted: #4a5750;
+  --chalk: #f4f1e8;
+  --chalk-muted: #c9d3cc;
+  --chalk-yellow: #f2ce45;
+  --danger: #a4271f;
+  --line: #d8d3c4;
+  --field-border: #6b7a71;
+
+  --font-body: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-chalk: 'Caveat', 'Segoe Print', cursive;
+
+  --radius: 8px;
+  --radius-small: 4px;
+  --tap: 44px;
+  --content-width: 720px;
+  --tabbar-height: 60px;
+
+  --gap-tight: 8px;
+  --gap-group: 16px;
+  --gap-section: 32px;
+
+  --chalk-squiggle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6C30 1 50 9 80 5s50-3 80 1 40 2 58-2' fill='none' stroke='%23f2ce45' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E");
+}

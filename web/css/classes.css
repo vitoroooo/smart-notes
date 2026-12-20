@@ -1,0 +1,91 @@
+.classroom-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.classroom-card {
+  display: grid;
+  gap: 12px;
+}
+
+.classroom-head {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.classroom-name {
+  font-size: 1.125rem;
+  overflow-wrap: anywhere;
+}
+
+.role-label {
+  flex: none;
+  padding: 2px 8px;
+  border: 1.5px solid var(--board);
+  border-radius: var(--radius-small);
+  color: var(--board);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.join-code-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 10px 12px;
+  background: var(--board);
+  border-radius: var(--radius-small);
+  color: var(--chalk);
+}
+
+.join-code {
+  color: var(--chalk-yellow);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.classroom-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+}
+
+.create-class summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--tap);
+  color: var(--board);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.create-class summary::-webkit-details-marker {
+  display: none;
+}
+
+.create-class summary::after {
+  content: '+';
+  margin-left: auto;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.create-class[open] summary {
+  margin-bottom: 12px;
+}
+
+.create-class[open] summary::after {
+  content: '\2212';
+}
+
+.auth-switch {
+  text-align: center;
+}

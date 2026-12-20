@@ -1,0 +1,91 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--tap);
+  padding: 0 18px;
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.button-primary {
+  background: var(--chalk-yellow);
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.button-primary:hover {
+  background: #f6da6a;
+}
+
+.button-secondary {
+  background: transparent;
+  border-color: var(--board);
+  color: var(--board);
+}
+
+.button-secondary:hover {
+  background: rgb(35 57 46 / 0.08);
+}
+
+.on-board .button-secondary,
+.app-header .button-secondary {
+  border-color: var(--chalk-muted);
+  color: var(--chalk);
+}
+
+.on-board .button-secondary:hover,
+.app-header .button-secondary:hover {
+  background: rgb(244 241 232 / 0.12);
+}
+
+.button-danger {
+  background: transparent;
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.button-danger:hover {
+  background: rgb(164 39 31 / 0.08);
+}
+
+.button-small {
+  min-height: var(--tap);
+  padding: 0 12px;
+}
+
+.button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.button-block {
+  width: 100%;
+}
+
+.card {
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.section {
+  display: grid;
+  gap: var(--gap-group);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--gap-tight);
+}

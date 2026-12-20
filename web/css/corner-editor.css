@@ -1,0 +1,89 @@
+.corner-dialog {
+  width: min(96vw, 760px);
+  max-height: 96dvh;
+  padding: 16px;
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 40px rgb(0 0 0 / 0.3);
+}
+
+.corner-dialog::backdrop {
+  background: rgb(29 38 33 / 0.6);
+}
+
+.corner-dialog > p {
+  margin: 6px 0 12px;
+}
+
+.corner-dialog .board-actions {
+  justify-content: flex-end;
+}
+
+.corner-stage {
+  display: grid;
+  place-items: center;
+  padding: 22px;
+  background: var(--board);
+  border-radius: var(--radius);
+}
+
+.corner-frame {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+
+.corner-photo {
+  max-width: 100%;
+  max-height: 56dvh;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.corner-outline {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.corner-outline polygon {
+  fill: rgb(242 206 69 / 0.18);
+  stroke: var(--chalk-yellow);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.corner-handle {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  transform: translate(-50%, -50%);
+  cursor: grab;
+  touch-action: none;
+}
+
+.corner-handle::after {
+  content: '';
+  position: absolute;
+  inset: 11px;
+  background: var(--chalk-yellow);
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.35);
+}
+
+.corner-handle:active {
+  cursor: grabbing;
+}
+
+.corner-handle:focus-visible {
+  outline: 3px solid var(--chalk);
+  outline-offset: -4px;
+}
