@@ -1,7 +1,7 @@
 # Smart Notes
 
 Aplikasi pemindai catatan kuliah untuk Tugas Besar Sistem Multimedia (CBK2CAB3),
-Kelompok Tujuh: Hafizh Vito El Kayyis, Fayyadh Irsyadul Haq, Davito Althafah Murnianto.
+Kelompok Tujuh: Hafizh Vito El Kayyis, Fayyadh Irsyadul Haq, Davito Althafah Murnianto, Rafi Saputra, dan Rasya Putra Islami Pasha.
 
 Versi online: https://sismul.vitooel.com
 
